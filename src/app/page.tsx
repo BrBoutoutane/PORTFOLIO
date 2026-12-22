@@ -1,69 +1,126 @@
-import Image from "next/image";
+import portfolio from "@/data/portfolio.json";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="site-shell">
+      <header className="site-header">
+        <a className="wordmark" href="#home" aria-label="Boutoutane Brahim, home">
+          <span className="wordmark-mark">BB</span>
+          <span>Boutoutane Brahim</span>
+        </a>
+        <nav className="main-nav" aria-label="Main navigation">
+          <a href="#expertise">Expertise</a>
+          <a href="#experience">Experience</a>
+          <a href="#services">Services</a>
+        </nav>
+        <a className="header-contact" href={`mailto:${portfolio.contact.email}`}>
+          Start a conversation <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main>
+        <section className="hero section-wrap" id="home">
+          <div className="hero-copy">
+            <p className="eyebrow"><span className="status-dot" /> {portfolio.profile.availability}</p>
+            <h1>{portfolio.profile.name.split(" ")[0]}<br />{portfolio.profile.name.split(" ").slice(1).join(" ")}<span className="name-period">.</span></h1>
+            <p className="hero-title">Procurement leadership for industries where every decision moves production.</p>
+            <p className="hero-summary">{portfolio.profile.shortBio}</p>
+            <div className="hero-actions">
+              <a className="button button-primary" href={`mailto:${portfolio.contact.email}`}>Discuss a mandate <span aria-hidden="true">↗</span></a>
+              <a className="text-link" href="#expertise">Explore expertise <span aria-hidden="true">↓</span></a>
+            </div>
+            <div className="hero-location"><span className="location-rule" />{portfolio.profile.location}<span className="location-divider">/</span> Algeria &amp; GCC</div>
+          </div>
+          <div className="hero-visual">
+            <div className="hero-photo" role="img" aria-label="Steelmaking process at an industrial plant" />
+            <div className="photo-index"><span>STEELMAKING</span><span>01 / 04</span></div>
+            <div className="hero-stamp"><span>30+</span><span>years in<br />heavy industry</span></div>
+          </div>
+          <div className="hero-scroll" aria-hidden="true"><span /> Scroll to explore</div>
+        </section>
+
+        <section className="metrics-band" aria-label="Career highlights">
+          <div className="metrics-inner">
+            {portfolio.highlights.map((item, index) => (
+              <div className="metric" key={item.metric}>
+                <span className="metric-index">0{index + 1}</span>
+                <div><strong>{item.metric}</strong><span>{item.label}</span></div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="content-section section-wrap" id="expertise">
+          <div className="section-heading">
+            <p className="section-kicker">01 / What I bring</p>
+            <h2>Make complex<br /><em>supply chains</em> work.</h2>
+            <p className="section-intro">Practical leadership across procurement, industrial inventory and public tender governance, grounded in the realities of production.</p>
+          </div>
+          <div className="expertise-list">
+            {portfolio.expertise.map((item, index) => (
+              <article className="expertise-item" key={item.title}>
+                <span className="item-number">0{index + 1}</span>
+                <div><h3>{item.title}</h3><p>{item.description}</p></div>
+                <span className="item-arrow" aria-hidden="true">↗</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="experience-section" id="experience">
+          <div className="section-wrap experience-layout">
+            <div className="experience-heading">
+              <p className="section-kicker">02 / A career in motion</p>
+              <h2>Built on the<br /><em>shop floor.</em></h2>
+              <p>Three decades of translating operational pressure into clearer, more reliable procurement systems.</p>
+              <a className="text-link light-link" href={portfolio.profile.linkedin} target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+            <div className="timeline">
+              {portfolio.experience.map((item, index) => (
+                <article className="timeline-item" key={item.role}>
+                  <div className="timeline-meta"><span className="timeline-dot" />{item.period}</div>
+                  <div className="timeline-content"><span className="timeline-count">0{index + 1}</span><h3>{item.role}</h3><p className="timeline-org">{item.organization}</p><p>{item.details}</p></div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="services-section section-wrap" id="services">
+          <div className="services-topline"><p className="section-kicker">03 / Advisory &amp; training</p><p>Clear priorities. Measurable operational impact.</p></div>
+          <h2>Where I can<br /><em>make a difference.</em></h2>
+          <div className="service-grid">
+            {portfolio.consultingPitches.map((pitch, index) => (
+              <article className="service-item" key={pitch.id}>
+                <span className="service-index">0{index + 1} / {pitch.targetAudience}</span>
+                <h3>{pitch.subject}</h3>
+                <ul>{pitch.keyOfferings.map((offering) => <li key={offering}>{offering}</li>)}</ul>
+              </article>
+            ))}
+          </div>
+          <div className="value-strip">
+            {portfolio.valueProposition.map((item) => <div key={item.title}><strong>{item.title}</strong><span>{item.description}</span></div>)}
+          </div>
+        </section>
+
+        <section className="contact-section" id="contact">
+          <div className="section-wrap contact-layout">
+            <div><p className="section-kicker">04 / Begin a conversation</p><h2>Let’s get to<br /><em>work.</em></h2><p className="contact-intro">Available for advisory mandates, leadership roles and tailored training across Algeria and the GCC.</p></div>
+            <div className="contact-details">
+              <a className="contact-email" href={`mailto:${portfolio.contact.email}`}>{portfolio.contact.email}<span aria-hidden="true">↗</span></a>
+              <div className="contact-meta"><span>Based in</span><strong>{portfolio.contact.location}</strong></div>
+              <div className="contact-meta"><span>Languages</span><strong>{portfolio.profile.languages.join(" · ")}</strong></div>
+              <a className="contact-linkedin" href={portfolio.contact.linkedin} target="_blank" rel="noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
       </main>
+
+      <footer className="site-footer section-wrap">
+        <a className="wordmark footer-wordmark" href="#home"><span className="wordmark-mark">BB</span><span>Boutoutane Brahim</span></a>
+        <span>Procurement / Supply Chain / Advisory</span>
+        <a href="#home">Back to top ↑</a>
+      </footer>
     </div>
   );
 }
