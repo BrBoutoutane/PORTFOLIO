@@ -29,7 +29,7 @@ export default function Home() {
               <a className="button button-primary" href={`mailto:${portfolio.contact.email}`}>Discuss a mandate <span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#expertise">Explore expertise <span aria-hidden="true">↓</span></a>
             </div>
-            <div className="hero-location"><span className="location-rule" />{portfolio.profile.location}<span className="location-divider">/</span> Algeria &amp; GCC</div>
+            <div className="hero-location"><span className="location-rule" />{portfolio.profile.location}<span className="location-divider">/</span> Algeria</div>
           </div>
           <div className="hero-visual">
             <div className="hero-photo" role="img" aria-label="Steelmaking process at an industrial plant" />
