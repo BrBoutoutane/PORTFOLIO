@@ -1,3 +1,4 @@
+
 {
   "profile": {
     "name": "Boutoutane Brahim",
@@ -5,32 +6,87 @@
     "location": "Annaba, Algeria",
     "availability": "Available for Advisory & Leadership Mandates",
     "linkedin": "https://dz.linkedin.com/in/boutoutane-brahim-01317128",
-    "languages": ["French", "Arabic", "English"],
+    "languages": [
+      "French",
+      "Arabic",
+      "English"
+    ],
     "summary": "Seasoned Procurement and Supply Chain Leader with over 30 years of executive experience in heavy industry and steel manufacturing. Proven track record in managing high-value raw material sourcing, optimizing complex industrial inventories, and driving ERP efficiency as an SAP Materials Management (SAP MM) Key User. Currently operating as an Independent Consultant and Corporate Trainer, advising organizations on supply chain rationalization, purchasing governance, and public procurement compliance (Marchés Publics).",
     "shortBio": "Boutoutane Brahim is a Procurement and Supply Chain Consultant and Trainer with more than 30 years of leadership experience in the steel industry. An expert in raw materials sourcing, inventory control, and SAP Materials Management (SAP MM), he advises companies across Algeria and the GCC on supply chain optimization and public procurement compliance. Alongside his independent consulting practice, he serves as a trainer in Purchasing and Public Tenders (Gestion des Achats et Marchés Publics) at the Institut Supérieur de Gestion Annaba (ISGA)."
   },
   "highlights": [
-    { "metric": "30+", "label": "Years in Steel & Heavy Industry" },
-    { "metric": "SAP MM", "label": "Certified Key User Expertise" },
-    { "metric": "ISGA", "label": "Corporate Procurement Trainer" },
-    { "metric": "MENA", "label": "Cross-Regional Advisory" }
+    {
+      "metric": "30+",
+      "label": "Years in Steel & Heavy Industry"
+    },
+    {
+      "metric": "SAP MM",
+      "label": "Certified Key User Expertise"
+    },
+    {
+      "metric": "ISGA",
+      "label": "Corporate Procurement Trainer"
+    },
+    {
+      "metric": "MENA",
+      "label": "Cross-Regional Advisory"
+    }
   ],
   "expertise": [
-    { "title": "Industrial & Steel Procurement", "description": "End-to-end strategic sourcing of raw materials, MRO spare parts, and heavy industrial equipment with 30+ years of steel sector leadership." },
-    { "title": "Public Tenders (Marchés Publics)", "description": "Regulatory compliance, bid preparation, tender evaluation, and procurement governance aligned with Algerian and MENA public codes." },
-    { "title": "SAP MM & ERP Optimization", "description": "Experienced SAP Materials Management Key User bridging warehouse realities with ERP accuracy, spend visibility, and demand forecasting." },
-    { "title": "Inventory & Warehouse Control", "description": "Stock rationalization frameworks designed to eliminate dead inventory, reduce carrying costs, and prevent critical production stoppages." },
-    { "title": "Executive Training & Capacity Building", "description": "Designing and delivering practical training programs for purchasing teams, supply chain managers, and tender committees." }
+    {
+      "title": "Industrial & Steel Procurement",
+      "description": "End-to-end strategic sourcing of raw materials, MRO spare parts, and heavy industrial equipment with 30+ years of steel sector leadership."
+    },
+    {
+      "title": "Public Tenders (Marchés Publics)",
+      "description": "Regulatory compliance, bid preparation, tender evaluation, and procurement governance aligned with Algerian and MENA public codes."
+    },
+    {
+      "title": "SAP MM & ERP Optimization",
+      "description": "Experienced SAP Materials Management Key User bridging warehouse realities with ERP accuracy, spend visibility, and demand forecasting."
+    },
+    {
+      "title": "Inventory & Warehouse Control",
+      "description": "Stock rationalization frameworks designed to eliminate dead inventory, reduce carrying costs, and prevent critical production stoppages."
+    },
+    {
+      "title": "Executive Training & Capacity Building",
+      "description": "Designing and delivering practical training programs for purchasing teams, supply chain managers, and tender committees."
+    }
   ],
   "experience": [
-    { "period": "2025 – Present", "role": "Independent Consultant – Purchasing & Public Procurement", "organization": "Self-Employed Advisory (Algeria)", "details": "Advising industrial firms and public-sector contractors on supply chain restructuring, supplier negotiations, cost reduction, and tender compliance." },
-    { "period": "2025 – Present", "role": "Corporate Trainer – Gestion des Achats et Marchés Publics", "organization": "Institut Supérieur de Gestion Annaba (ISGA)", "details": "Designing and delivering practical on-site training courses for purchasing managers, buyers, and tender committees." },
-    { "period": "30+ Years Track Record", "role": "Senior Procurement & Supply Chain Leader", "organization": "Heavy & Steel Manufacturing Industry", "details": "Led raw materials procurement, large-scale industrial inventory operations, and SAP MM implementation workflows." }
+    {
+      "period": "2025 – Present",
+      "role": "Independent Consultant – Purchasing & Public Procurement",
+      "organization": "Self-Employed Advisory (Algeria)",
+      "details": "Advising industrial firms and public-sector contractors on supply chain restructuring, supplier negotiations, cost reduction, and tender compliance."
+    },
+    {
+      "period": "2025 – Present",
+      "role": "Corporate Trainer – Gestion des Achats et Marchés Publics",
+      "organization": "Institut Supérieur de Gestion Annaba (ISGA)",
+      "details": "Designing and delivering practical on-site training courses for purchasing managers, buyers, and tender committees."
+    },
+    {
+      "period": "30+ Years Track Record",
+      "role": "Senior Procurement & Supply Chain Leader",
+      "organization": "Heavy & Steel Manufacturing Industry",
+      "details": "Led raw materials procurement, large-scale industrial inventory operations, and SAP MM implementation workflows."
+    }
   ],
   "valueProposition": [
-    { "title": "Zero Learning Curve", "description": "Immediate operational impact in complex steel, manufacturing, and heavy industrial supply chains." },
-    { "title": "Audit-Ready Compliance", "description": "Strict adherence to public tender codes (Marchés Publics) and internal procurement governance." },
-    { "title": "Multilingual Execution", "description": "Fluent operational delivery in French, Arabic, and professional English for local clients." }
+    {
+      "title": "Zero Learning Curve",
+      "description": "Immediate operational impact in complex steel, manufacturing, and heavy industrial supply chains."
+    },
+    {
+      "title": "Audit-Ready Compliance",
+      "description": "Strict adherence to public tender codes (Marchés Publics) and internal procurement governance."
+    },
+    {
+      "title": "Multilingual Execution",
+      "description": "Fluent operational delivery in French, Arabic, and professional English for local clients."
+    }
   ],
   "consultingPitches": [
     {
@@ -52,8 +108,7 @@
         "Procurement Audits & Governance: Reviewing internal purchasing procedures to mitigate regulatory risks and ensure full compliance with local procurement codes.",
         "Team Upskilling: Delivering tailored, practical workshops for procurement officers and tender committees (COP/COEO frameworks)."
       ]
-    },
-    
+    }
   ],
   "contact": {
     "location": "Annaba, Algeria (Open to GCC Relocation / Travel)",
