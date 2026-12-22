@@ -105,7 +105,7 @@ export default function Home() {
 
         <section className="contact-section" id="contact">
           <div className="section-wrap contact-layout">
-            <div><p className="section-kicker">04 / Begin a conversation</p><h2>Let’s get to<br /><em>work.</em></h2><p className="contact-intro">Available for advisory mandates, leadership roles and tailored training across Algeria and the GCC.</p></div>
+            <div><p className="section-kicker">04 / Begin a conversation</p><h2>Let’s get to<br /><em>work.</em></h2><p className="contact-intro">Available for advisory mandates, leadership roles and tailored training across Algeria.</p></div>
             <div className="contact-details">
               <a className="contact-email" href={`mailto:${portfolio.contact.email}`}>{portfolio.contact.email}<span aria-hidden="true">↗</span></a>
               <div className="contact-meta"><span>Based in</span><strong>{portfolio.contact.location}</strong></div>
