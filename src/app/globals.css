@@ -33,11 +33,13 @@ body {
 .wordmark { display: inline-flex; gap: 11px; align-items: center; color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 700; }
 .wordmark-mark { width: 35px; height: 35px; display: grid; place-items: center; color: var(--paper); background: var(--green); font-family: Georgia, serif; font-size: 13px; letter-spacing: 0; }
 .main-nav { display: flex; gap: 38px; }
-.main-nav a, .header-contact { color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 600; }
+.header-actions { display: flex; align-items: center; gap: 20px; }
+.main-nav a, .header-contact, .header-whatsapp { color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 600; }
 .main-nav a { transition: color .2s ease; }
-.main-nav a:hover, .text-link:hover, .contact-linkedin:hover { color: var(--rust); }
-.header-contact { display: inline-flex; gap: 14px; align-items: center; border-bottom: 1px solid var(--green); padding: 0 0 8px; }
+.main-nav a:hover, .text-link:hover, .contact-linkedin:hover, .header-whatsapp:hover { color: var(--rust); }
+.header-contact, .header-whatsapp { display: inline-flex; gap: 10px; align-items: center; border-bottom: 1px solid var(--green); padding: 0 0 8px; }
 .header-contact span, .contact-email span { color: var(--rust); font-size: 18px; }
+.header-whatsapp span { color: var(--green); font-size: 16px; }
 .hero { position: relative; min-height: 640px; padding-top: 85px; padding-bottom: 80px; display: grid; grid-template-columns: 1fr 0.9fr; gap: 52px; align-items: center; }
 .hero-copy { position: relative; z-index: 1; animation: rise-in .7s ease-out both; }
 .eyebrow, .section-kicker { color: var(--rust); font-size: 10px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
@@ -155,7 +157,8 @@ h2 em { color: var(--rust); font-weight: 400; }
   .wordmark { gap: 8px; font-size: 11px; }
   .wordmark-mark { width: 31px; height: 31px; }
   .main-nav { display: none; }
-  .header-contact { gap: 7px; font-size: 10px; }
+  .header-actions { gap: 12px; }
+  .header-contact, .header-whatsapp { gap: 5px; font-size: 10px; }
   .hero { display: flex; flex-direction: column; align-items: stretch; gap: 33px; padding-top: 55px; padding-bottom: 60px; }
   .eyebrow { margin-bottom: 22px; font-size: 9px; letter-spacing: .8px; }
   h1 { margin-bottom: 17px; font-size: 55px; }

@@ -1,6 +1,8 @@
 import portfolio from "@/data/portfolio.json";
 
 export default function Home() {
+  const whatsappNumber = portfolio.contact.phone.replace(/\D/g, "");
+
   return (
     <div className="site-shell">
       <header className="site-header">
@@ -13,9 +15,14 @@ export default function Home() {
           <a href="#experience">Experience</a>
           <a href="#services">Services</a>
         </nav>
-        <a className="header-contact" href={`mailto:${portfolio.contact.email}`}>
-          Start a conversation <span aria-hidden="true">↗</span>
-        </a>
+        <div className="header-actions">
+          <a className="header-contact" href={`mailto:${portfolio.contact.email}`}>
+            Start a conversation <span aria-hidden="true">↗</span>
+          </a>
+          <a className="header-whatsapp" href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noreferrer">
+            Make a call <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </header>
 
       <main>
