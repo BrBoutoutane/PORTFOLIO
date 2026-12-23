@@ -21,7 +21,7 @@ export default function Home() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="status-dot" /> {portfolio.profile.availability}</p>
+            <p className="eyebrow"><span className="status-dot" /><span className="availability-copy">{portfolio.profile.availability}</span></p>
             <h1>{portfolio.profile.name.split(" ")[0]}<br />{portfolio.profile.name.split(" ").slice(1).join(" ")}<span className="name-period">.</span></h1>
             <p className="hero-title">Procurement leadership for industries where every decision moves production.</p>
             <p className="hero-summary">{portfolio.profile.shortBio}</p>
