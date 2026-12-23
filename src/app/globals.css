@@ -113,6 +113,9 @@ h2 em { color: var(--rust); font-weight: 400; }
 .service-item ul { margin: 0; padding: 0; list-style: none; }
 .service-item li { position: relative; margin-bottom: 11px; padding-left: 14px; color: var(--muted); font-size: 10px; line-height: 1.65; }
 .service-item li::before { position: absolute; left: 0; color: var(--rust); content: "+"; }
+.service-phases { display: grid; gap: 20px; }
+.service-phase h4 { margin: 0 0 10px; color: var(--green); font-size: 11px; line-height: 1.5; }
+.service-phase li strong { color: var(--ink); }
 .value-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding-top: 32px; }
 .value-strip div { display: grid; gap: 8px; }
 .value-strip strong { font-family: Georgia, serif; font-size: 17px; font-weight: 400; }

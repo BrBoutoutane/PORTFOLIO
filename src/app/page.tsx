@@ -94,7 +94,22 @@ export default function Home() {
               <article className="service-item" key={pitch.id}>
                 <span className="service-index">0{index + 1} / {pitch.targetAudience}</span>
                 <h3>{pitch.subject}</h3>
-                <ul>{pitch.keyOfferings.map((offering) => <li key={offering}>{offering}</li>)}</ul>
+                {"phases" in pitch && pitch.phases ? (
+                  <div className="service-phases">
+                    {pitch.phases.map((phase) => (
+                      <section className="service-phase" key={phase.title}>
+                        <h4>{phase.title}</h4>
+                        <ul>
+                          {phase.items.map((item) => (
+                            <li key={item.title}><strong>{item.title}:</strong> {item.description}</li>
+                          ))}
+                        </ul>
+                      </section>
+                    ))}
+                  </div>
+                ) : (
+                  <ul>{pitch.keyOfferings.map((offering) => <li key={offering}>{offering}</li>)}</ul>
+                )}
               </article>
             ))}
           </div>

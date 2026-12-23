@@ -113,8 +113,50 @@
       "id": "industrial-business-development",
       "targetAudience": "Introduction Facilitation",
       "subject": "Industrial Business Development & Market Entry Proposal (Introduction Facilitator)",
-      "keyOfferings": [
-        "Industrial Business Development & Market Entry Proposal (Introduction Facilitator)"
+      "phases": [
+        {
+          "title": "1. Market Assessment & Partner Qualification (Weeks 1–3)",
+          "items": [
+            {
+              "title": "Opportunity Mapping",
+              "description": "Identify active needs, upcoming tenders, and pain points (critical spare parts, maintenance bottlenecks, cost-reduction initiatives) across target industrial plants."
+            },
+            {
+              "title": "Vendor Registration",
+              "description": "Guide and assist the partner through mandatory vendor qualification and registration processes with major industrial accounts."
+            }
+          ]
+        },
+        {
+          "title": "2. Strategic Introductions & Positioning (Ongoing)",
+          "items": [
+            {
+              "title": "B2B Matchmaking",
+              "description": "Organize and facilitate targeted technical and commercial meetings between the partner’s engineering/sales teams and key plant decision-makers."
+            },
+            {
+              "title": "Technical Alignment",
+              "description": "Translate the partner's value proposition into the specific operational language and KPIs valued by Algerian plant managers."
+            }
+          ]
+        },
+        {
+          "title": "3. Tender Support & Deal Closing (Project-Based)",
+          "items": [
+            {
+              "title": "Tender Intelligence & Analysis",
+              "description": "Early identification of public and restricted consultations (Appels d’Offres / Consultations Restreintes) and thorough review of technical/commercial terms."
+            },
+            {
+              "title": "Bid Optimization",
+              "description": "Advise on pricing strategy, local partnerships, after-sales service (SAV) guarantees, and compliance checklists prior to submission."
+            },
+            {
+              "title": "Contract Follow-Up",
+              "description": "Support during commercial negotiations, purchase order (PO) issuance, and initial delivery/commissioning phases."
+            }
+          ]
+        }
       ]
     }
   ],
