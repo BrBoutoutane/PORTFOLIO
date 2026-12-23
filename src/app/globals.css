@@ -146,6 +146,10 @@ h2 em { color: var(--rust); font-weight: 400; }
 .contact-meta span { color: var(--muted); }
 .contact-meta strong { color: var(--ink); font-weight: 600; }
 .contact-linkedin { display: inline-flex; gap: 10px; margin-top: 12px; color: var(--green); text-decoration: none; font-size: 10px; font-weight: 700; }
+.contact-resume { display: flex; width: fit-content; align-items: center; gap: 14px; margin-top: 18px; padding: 11px 14px; border: 1px solid var(--green); color: var(--green); text-decoration: none; font-size: 10px; font-weight: 700; transition: background .2s ease, color .2s ease; }
+.contact-resume span { color: var(--rust); font-size: 16px; }
+.contact-resume:hover { background: var(--green); color: #fff; }
+.contact-resume:hover span { color: #f0a184; }
 .site-footer { min-height: 85px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
 .site-footer > span, .site-footer > a:last-child { color: var(--muted); font-size: 9px; text-decoration: none; }
 .footer-wordmark { font-size: 11px; }
