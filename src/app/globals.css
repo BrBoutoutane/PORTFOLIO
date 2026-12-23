@@ -61,7 +61,7 @@ h1 { max-width: 650px; margin-bottom: 20px; font-size: 76px; line-height: .96; }
 .location-rule { width: 25px; height: 1px; background: var(--rust); }
 .location-divider { color: #a4aaa2; }
 .hero-visual { position: relative; min-height: 432px; margin-right: -56px; animation: rise-in .85s .1s ease-out both; }
-.hero-photo { position: absolute; inset: 0 0 28px 18px; background: linear-gradient(180deg, #10272015, #10272049), url("https://www.larousse.fr/encyclopedie/data/images/1010283-%c3%89laboration_de_lacier.jpg") center 48% / cover; filter: saturate(.72); }
+.hero-photo { position: absolute; inset: 0 0 28px 18px; background: linear-gradient(180deg, transparent 62%, #10272052), url("/boutoutane-brahim-photo.png") center 35% / cover; }
 .hero-visual::before { position: absolute; z-index: 1; inset: 16px auto 0 0; width: 1px; background: var(--rust); content: ""; }
 .photo-index { position: absolute; right: 36px; bottom: 45px; left: 38px; z-index: 2; display: flex; justify-content: space-between; color: #fff; font-size: 9px; font-weight: 700; letter-spacing: 1.2px; }
 .hero-stamp { position: absolute; z-index: 3; right: 0; top: 38px; width: 125px; height: 125px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; background: var(--rust); color: #fff; text-align: center; transform: rotate(4deg); }
