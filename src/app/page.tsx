@@ -12,10 +12,10 @@ export default function Home() {
           <span>Boutoutane Brahim</span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
-          <a href="#expertise">Expertise</a>
           <a href="#experience">Experience</a>
+          <a href="#expertise">Expertise</a>
           <a href="#services">Services</a>
-                  <a href="#insights">Insights</a>
+          <a href="#insights">Insights</a>
         </nav>
         <div className="header-actions">
           <a className="header-contact" href={`mailto:${portfolio.contact.email}`}>
@@ -32,8 +32,8 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow"><span className="status-dot" /><span className="availability-copy">{portfolio.profile.availability}</span></p>
             <h1>{portfolio.profile.name.split(" ")[0]}<br />{portfolio.profile.name.split(" ").slice(1).join(" ")}<span className="name-period">.</span></h1>
-            <p className="hero-title">Procurement leadership for industries where every decision moves production.</p>
-            <p className="hero-summary">{portfolio.profile.shortBio}</p>
+            <p className="hero-title">{portfolio.profile.title}</p>
+            <p className="hero-summary">{portfolio.profile.summary}</p>
             <div className="hero-actions">
               <a className="button button-primary" href={`mailto:${portfolio.contact.email}`}>Discuss a mandate <span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#expertise">Explore expertise <span aria-hidden="true">↓</span></a>
@@ -61,27 +61,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="content-section section-wrap" id="expertise">
-          <div className="section-heading">
-            <p className="section-kicker">01 / What I bring</p>
-            <h2>Make complex<br /><em>supply chains</em> work.</h2>
-            <p className="section-intro">Practical leadership across procurement, industrial inventory and public tender governance, grounded in the realities of production.</p>
-          </div>
-          <div className="expertise-list">
-            {portfolio.expertise.map((item, index) => (
-              <article className="expertise-item" key={item.title}>
-                <span className="item-number">0{index + 1}</span>
-                <div><h3>{item.title}</h3><p>{item.description}</p></div>
-                <span className="item-arrow" aria-hidden="true">↗</span>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <section className="experience-section" id="experience">
           <div className="section-wrap experience-layout">
             <div className="experience-heading">
-              <p className="section-kicker">02 / A career in motion</p>
+              <p className="section-kicker">01 / A career in motion</p>
               <h2>Built on the<br /><em>shop floor.</em></h2>
               <p>Three decades of translating operational pressure into clearer, more reliable procurement systems.</p>
               <a className="text-link light-link" href={portfolio.profile.linkedin} target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
@@ -94,6 +77,23 @@ export default function Home() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="content-section section-wrap" id="expertise">
+          <div className="section-heading">
+            <p className="section-kicker">02 / What I bring</p>
+            <h2>Make complex<br /><em>supply chains</em> work.</h2>
+            <p className="section-intro">Practical leadership across procurement, industrial inventory and public tender governance, grounded in the realities of production.</p>
+          </div>
+          <div className="expertise-list">
+            {portfolio.expertise.map((item, index) => (
+              <article className="expertise-item" key={item.title}>
+                <span className="item-number">0{index + 1}</span>
+                <div><h3>{item.title}</h3><p>{item.description}</p></div>
+                <span className="item-arrow" aria-hidden="true">↗</span>
+              </article>
+            ))}
           </div>
         </section>
 
