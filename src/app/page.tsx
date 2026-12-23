@@ -20,7 +20,7 @@ export default function Home() {
             Start a conversation <span aria-hidden="true">↗</span>
           </a>
           <a className="header-whatsapp" href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noreferrer">
-            Make a call <span aria-hidden="true">↗</span>
+            Chat on WhatsApp <span aria-hidden="true">↗</span>
           </a>
         </div>
       </header>
