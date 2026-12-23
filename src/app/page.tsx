@@ -1,4 +1,5 @@
 import portfolio from "@/data/portfolio.json";
+import LocalClock from "./local-clock";
 
 export default function Home() {
   const whatsappNumber = portfolio.contact.phone.replace(/\D/g, "");
@@ -37,6 +38,7 @@ export default function Home() {
               <a className="text-link" href="#expertise">Explore expertise <span aria-hidden="true">↓</span></a>
             </div>
             <div className="hero-location"><span className="location-rule" />{portfolio.profile.location}<span className="location-divider">/</span> Algeria</div>
+            <LocalClock />
           </div>
           <div className="hero-visual">
             <div className="hero-photo" role="img" aria-label="Steelmaking process at an industrial plant" />

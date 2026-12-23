@@ -60,6 +60,10 @@ h1 { max-width: 650px; margin-bottom: 20px; font-size: 76px; line-height: .96; }
 .button-primary span { color: #f0a184; font-size: 16px; }
 .text-link { display: inline-flex; align-items: center; gap: 12px; color: var(--green); text-decoration: none; font-size: 11px; font-weight: 700; transition: color .2s ease; }
 .hero-location { display: flex; align-items: center; gap: 11px; margin-top: 52px; color: var(--muted); font-size: 10px; font-weight: 600; }
+.hero-clock { display: grid; gap: 5px; width: fit-content; margin-top: 17px; padding-left: 36px; border-left: 1px solid var(--line); }
+.hero-clock-label { color: var(--rust); font-size: 9px; font-weight: 700; letter-spacing: .8px; }
+.hero-clock-reading { display: flex; align-items: baseline; gap: 13px; color: var(--muted); font-size: 10px; font-variant-numeric: tabular-nums; }
+.hero-clock-reading strong { color: var(--green); font-size: 15px; font-weight: 700; }
 .location-rule { width: 25px; height: 1px; background: var(--rust); }
 .location-divider { color: #a4aaa2; }
 .hero-visual { position: relative; min-height: 432px; margin-right: -56px; animation: rise-in .85s .1s ease-out both; }
@@ -166,6 +170,7 @@ h2 em { color: var(--rust); font-weight: 400; }
   .hero-summary { font-size: 12px; }
   .hero-actions { flex-wrap: wrap; gap: 18px; }
   .hero-location { margin-top: 27px; }
+  .hero-clock { margin-top: 13px; padding-left: 0; border-left: 0; }
   .hero-visual { width: 100%; min-height: 330px; margin-right: -20px; }
   .hero-photo { left: 10px; }
   .hero-portrait { top: -15px; right: 10px; width: 112px; height: 132px; border-width: 5px; }
