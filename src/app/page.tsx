@@ -15,6 +15,7 @@ export default function Home() {
           <a href="#expertise">Expertise</a>
           <a href="#experience">Experience</a>
           <a href="#services">Services</a>
+                  <a href="#insights">Insights</a>
         </nav>
         <div className="header-actions">
           <a className="header-contact" href={`mailto:${portfolio.contact.email}`}>
@@ -128,9 +129,26 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="insights-section section-wrap" id="insights">
+          <div className="insights-heading">
+            <p className="section-kicker">04 / Lessons learned &amp; field experience</p>
+            <h2>Track Record &amp; Insights</h2>
+          </div>
+          <div className="insights-grid">
+            <article className="insight-item">
+              <h3>Field Experience &amp; Key Insights</h3>
+              <p>Beyond theoretical advice, my approach is built on hands-on field experience. By sharing practical lessons learned from past industrial and procurement operations, I help partners anticipate challenges, streamline decision-making, and avoid costly mistakes from day one.</p>
+            </article>
+            <article className="insight-item">
+              <h3>Proven Track Record &amp; Lessons Learned</h3>
+              <p>Every project brings valuable operational insights. Through real-world feedback and documented results, I translate years of on-the-ground experience into clear, actionable guidance—giving partners the confidence and market intelligence needed to succeed.</p>
+            </article>
+          </div>
+        </section>
+
         <section className="contact-section" id="contact">
           <div className="section-wrap contact-layout">
-            <div><p className="section-kicker">04 / Begin a conversation</p><h2>Let’s get to<br /><em>work.</em></h2><p className="contact-intro">Available for advisory mandates, leadership roles and tailored training across Algeria.</p></div>
+            <div><p className="section-kicker">05 / Begin a conversation</p><h2>Let’s get to<br /><em>work.</em></h2><p className="contact-intro">Available for advisory mandates, leadership roles and tailored training across Algeria.</p></div>
             <div className="contact-details">
               <a className="contact-email" href={`mailto:${portfolio.contact.email}`}>{portfolio.contact.email}<span aria-hidden="true">↗</span></a>
               <div className="contact-meta"><span>Based in</span><strong>{portfolio.contact.location}</strong></div>
