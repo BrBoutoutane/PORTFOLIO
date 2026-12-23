@@ -154,7 +154,7 @@ export default function Home() {
               <div className="contact-meta"><span>Based in</span><strong>{portfolio.contact.location}</strong></div>
               <div className="contact-meta"><span>Languages</span><strong>{portfolio.profile.languages.join(" · ")}</strong></div>
               <a className="contact-linkedin" href={portfolio.contact.linkedin} target="_blank" rel="noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
-              <a className="contact-resume" href="/Brahim%20Boutoutane%20%E2%80%94%20Resume%20Dec%202026.pdf" download="Brahim Boutoutane — Resume Dec 2026.pdf" aria-label="Download Brahim Boutoutane Resume, December 2026, PDF">Download CV <span aria-hidden="true">↓</span></a>
+              <a className="contact-resume" href="/Brahim%20Boutoutane%20%E2%80%94%20Resume%20Dec%202026%20V1.pdf" download="Brahim Boutoutane — Resume Dec 2026 V1.pdf" aria-label="Download Brahim Boutoutane Resume, December 2026 V1, PDF">Download CV <span aria-hidden="true">↓</span></a>
             </div>
           </div>
         </section>
