@@ -32,8 +32,9 @@ export default function Home() {
             <div className="hero-location"><span className="location-rule" />{portfolio.profile.location}<span className="location-divider">/</span> Algeria</div>
           </div>
           <div className="hero-visual">
-            <div className="hero-photo" role="img" aria-label="Portrait of Boutoutane Brahim" />
-            <div className="photo-index"><span>PROFILE</span><span>ANNABA, ALGERIA</span></div>
+            <div className="hero-photo" role="img" aria-label="Steelmaking process at an industrial plant" />
+            <div className="hero-portrait" role="img" aria-label="Portrait of Boutoutane Brahim" />
+            <div className="photo-index"><span>STEELMAKING</span><span>ANNABA, ALGERIA</span></div>
             <div className="hero-stamp"><span>30+</span><span>years in<br />heavy industry</span></div>
           </div>
           <div className="hero-scroll" aria-hidden="true"><span /> Scroll to explore</div>
